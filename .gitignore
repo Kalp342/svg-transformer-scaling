@@ -12,8 +12,6 @@ data/tokenized/
 # Generated zip archives
 *.zip
 
-# Internal run instructions (replaced by README.md)
-HOW_TO_RUN.md
 
 # Python cache
 __pycache__/
