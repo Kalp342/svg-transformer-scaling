@@ -1,0 +1,25 @@
+# Python virtual environment
+svg_env/
+
+# Model checkpoints (binary weights, large)
+checkpoints/
+
+# Training data (raw, processed, tokenized)
+data/raw/
+data/processed/
+data/tokenized/
+
+# Generated zip archives
+*.zip
+
+# Internal run instructions (replaced by README.md)
+HOW_TO_RUN.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/

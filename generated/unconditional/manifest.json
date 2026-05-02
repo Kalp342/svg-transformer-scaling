@@ -1,0 +1,92 @@
+[
+  {
+    "index": 0,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_000.svg",
+    "rendered": false,
+    "length": 1218,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M8.8781251907348"
+  },
+  {
+    "index": 1,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_001.svg",
+    "rendered": false,
+    "length": 1402,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M11.662500381469"
+  },
+  {
+    "index": 2,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_002.svg",
+    "rendered": false,
+    "length": 1116,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M10.565625190734"
+  },
+  {
+    "index": 3,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_003.svg",
+    "rendered": false,
+    "length": 1043,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M11.662500381469"
+  },
+  {
+    "index": 4,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_004.svg",
+    "rendered": false,
+    "length": 1263,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M9.46875 5.8 L9."
+  },
+  {
+    "index": 5,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_005.svg",
+    "rendered": false,
+    "length": 1258,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M16.21875 4.2 L1"
+  },
+  {
+    "index": 6,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_006.svg",
+    "rendered": false,
+    "length": 1514,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M10.143750190734"
+  },
+  {
+    "index": 7,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_007.svg",
+    "rendered": false,
+    "length": 1100,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M10.818750381469"
+  },
+  {
+    "index": 8,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_008.svg",
+    "rendered": false,
+    "length": 1280,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M13.434374809265"
+  },
+  {
+    "index": 9,
+    "temperature": 0.8,
+    "prefix": "<svg",
+    "svg_path": "generated/unconditional\\temp_0.8\\sample_009.svg",
+    "rendered": false,
+    "length": 1634,
+    "svg_snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 24.0 24.0\" height=\"200px\" width=\"200px\"><path fill=\"none\" stroke=\"black\" stroke-width=\".3\" stroke-opacity=\"1.0\" filling=\"0\" d=\"M10.987500190734"
+  }
+]

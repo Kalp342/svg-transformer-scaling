@@ -1,0 +1,216 @@
+# This is a base shape file encoded in yaml
+# - `null` indicates a dimension is "finite", i.e. a non-"width" dimension
+# - a number indicates the base dimension of an "infinite" dimension, i.e. some notion of "width"
+blocks.0.attn.out_proj.weight:
+- 64
+- 64
+blocks.0.attn.qkv.weight:
+- 192
+- 64
+blocks.0.ffn.fc1.weight:
+- 256
+- 64
+blocks.0.ffn.fc2.weight:
+- 64
+- 256
+blocks.0.ln1.bias:
+- 64
+blocks.0.ln1.weight:
+- 64
+blocks.0.ln2.bias:
+- 64
+blocks.0.ln2.weight:
+- 64
+blocks.1.attn.out_proj.weight:
+- 64
+- 64
+blocks.1.attn.qkv.weight:
+- 192
+- 64
+blocks.1.ffn.fc1.weight:
+- 256
+- 64
+blocks.1.ffn.fc2.weight:
+- 64
+- 256
+blocks.1.ln1.bias:
+- 64
+blocks.1.ln1.weight:
+- 64
+blocks.1.ln2.bias:
+- 64
+blocks.1.ln2.weight:
+- 64
+blocks.2.attn.out_proj.weight:
+- 64
+- 64
+blocks.2.attn.qkv.weight:
+- 192
+- 64
+blocks.2.ffn.fc1.weight:
+- 256
+- 64
+blocks.2.ffn.fc2.weight:
+- 64
+- 256
+blocks.2.ln1.bias:
+- 64
+blocks.2.ln1.weight:
+- 64
+blocks.2.ln2.bias:
+- 64
+blocks.2.ln2.weight:
+- 64
+blocks.3.attn.out_proj.weight:
+- 64
+- 64
+blocks.3.attn.qkv.weight:
+- 192
+- 64
+blocks.3.ffn.fc1.weight:
+- 256
+- 64
+blocks.3.ffn.fc2.weight:
+- 64
+- 256
+blocks.3.ln1.bias:
+- 64
+blocks.3.ln1.weight:
+- 64
+blocks.3.ln2.bias:
+- 64
+blocks.3.ln2.weight:
+- 64
+blocks.4.attn.out_proj.weight:
+- 64
+- 64
+blocks.4.attn.qkv.weight:
+- 192
+- 64
+blocks.4.ffn.fc1.weight:
+- 256
+- 64
+blocks.4.ffn.fc2.weight:
+- 64
+- 256
+blocks.4.ln1.bias:
+- 64
+blocks.4.ln1.weight:
+- 64
+blocks.4.ln2.bias:
+- 64
+blocks.4.ln2.weight:
+- 64
+blocks.5.attn.out_proj.weight:
+- 64
+- 64
+blocks.5.attn.qkv.weight:
+- 192
+- 64
+blocks.5.ffn.fc1.weight:
+- 256
+- 64
+blocks.5.ffn.fc2.weight:
+- 64
+- 256
+blocks.5.ln1.bias:
+- 64
+blocks.5.ln1.weight:
+- 64
+blocks.5.ln2.bias:
+- 64
+blocks.5.ln2.weight:
+- 64
+blocks.6.attn.out_proj.weight:
+- 64
+- 64
+blocks.6.attn.qkv.weight:
+- 192
+- 64
+blocks.6.ffn.fc1.weight:
+- 256
+- 64
+blocks.6.ffn.fc2.weight:
+- 64
+- 256
+blocks.6.ln1.bias:
+- 64
+blocks.6.ln1.weight:
+- 64
+blocks.6.ln2.bias:
+- 64
+blocks.6.ln2.weight:
+- 64
+blocks.7.attn.out_proj.weight:
+- 64
+- 64
+blocks.7.attn.qkv.weight:
+- 192
+- 64
+blocks.7.ffn.fc1.weight:
+- 256
+- 64
+blocks.7.ffn.fc2.weight:
+- 64
+- 256
+blocks.7.ln1.bias:
+- 64
+blocks.7.ln1.weight:
+- 64
+blocks.7.ln2.bias:
+- 64
+blocks.7.ln2.weight:
+- 64
+blocks.8.attn.out_proj.weight:
+- 64
+- 64
+blocks.8.attn.qkv.weight:
+- 192
+- 64
+blocks.8.ffn.fc1.weight:
+- 256
+- 64
+blocks.8.ffn.fc2.weight:
+- 64
+- 256
+blocks.8.ln1.bias:
+- 64
+blocks.8.ln1.weight:
+- 64
+blocks.8.ln2.bias:
+- 64
+blocks.8.ln2.weight:
+- 64
+blocks.9.attn.out_proj.weight:
+- 64
+- 64
+blocks.9.attn.qkv.weight:
+- 192
+- 64
+blocks.9.ffn.fc1.weight:
+- 256
+- 64
+blocks.9.ffn.fc2.weight:
+- 64
+- 256
+blocks.9.ln1.bias:
+- 64
+blocks.9.ln1.weight:
+- 64
+blocks.9.ln2.bias:
+- 64
+blocks.9.ln2.weight:
+- 64
+head.weight:
+- null
+- 64
+ln_f.bias:
+- 64
+ln_f.weight:
+- 64
+pos_emb.weight:
+- null
+- 64
+tok_emb.weight:
+- null
+- 64
